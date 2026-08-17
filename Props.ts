@@ -292,3 +292,5 @@ export interface Props extends HTMLAttributes {
 	'viewBox'?: string;
 	'width'?: number | string;
 }
+
+export default Props;

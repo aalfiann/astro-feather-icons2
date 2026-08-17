@@ -9,7 +9,9 @@ const licenseText = `/*! feather-icons | MIT License | https://feathericons.com/
 const toAstroComponent = (innerSVG, title) => `---
 ${licenseText}
 
-export { Props } from "./Props.ts";
+import _Props from "./Props";
+
+export type Props = _Props;
 
 let {
 	size,
